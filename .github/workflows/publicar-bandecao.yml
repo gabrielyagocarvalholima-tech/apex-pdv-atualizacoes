@@ -1,0 +1,33 @@
+# Publica o PDV do Bandecão 1.1.0 em Releases. Só mexe na release "bandecao".
+name: Publicar PDV Bandecão 1.1.0
+on:
+  push:
+    branches: [claude/pdv-1.1.0]
+permissions:
+  contents: write
+concurrency: publicar-bandecao
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar e conferir
+        working-directory: pdv-1.1.0
+        run: |
+          cat pedaco-*.bin > bandecao-pdv-instalador-1.1.0.exe
+          cat capa-inicio.bin bandecao-pdv-instalador-1.1.0.exe capa-fim.bin > Instalar-bandecao.exe
+          sha256sum -c conferir.txt
+      - name: Conferir a versão no ar
+        run: |
+          gh release download bandecao -p latest.yml -O no-ar.yml
+          grep -qx 'version: 1.0.11' no-ar.yml
+      - name: Enviar os instaladores e, por último, o aviso de versão
+        working-directory: pdv-1.1.0
+        run: |
+          gh release upload bandecao bandecao-pdv-instalador-1.1.0.exe bandecao-pdv-instalador-1.1.0.exe.blockmap --clobber
+          gh release upload bandecao Instalar-bandecao.exe --clobber
+          gh release upload bandecao latest.yml --clobber
