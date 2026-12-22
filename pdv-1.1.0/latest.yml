@@ -1,0 +1,15 @@
+version: 1.1.0
+files:
+  - url: bandecao-pdv-instalador-1.1.0.exe
+    sha512: qpP91GMpQ62U+zW4l7qrqxN/cQlNr9mVU2L69LrZKWOgAWfZ14uDIr68MFxHj0LtuhgCixbXviBUyrTKlyxXBw==
+    size: 108065942
+path: bandecao-pdv-instalador-1.1.0.exe
+sha512: qpP91GMpQ62U+zW4l7qrqxN/cQlNr9mVU2L69LrZKWOgAWfZ14uDIr68MFxHj0LtuhgCixbXviBUyrTKlyxXBw==
+releaseDate: '2026-12-22T15:17:21.562Z'
+releaseNotes: |
+  - Telas novas: menu do lado, cardápio inteiro numa tela só e total bem grande
+  - Abre mais rápido e gasta bem menos memória em computador fraco
+  - Cupom sai mais rápido, e uma impressora parada não segura a outra
+  - Mesa só fica ocupada depois do primeiro item
+  - Taxa de entrega entra sozinha no pedido por telefone
+  - Funciona também em computador com Linux

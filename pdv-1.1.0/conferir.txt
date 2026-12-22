@@ -1,0 +1,4 @@
+f1f4befa545eedf9b46d8f3c3e14652b8f0c30c284e8dca72eb1c6f800a28c38  Instalar-bandecao.exe
+55a8c2a47bdb28bbc89f1a674dfb99fc87caaa6e5dbb5a3274fac948ac551214  bandecao-pdv-instalador-1.1.0.exe
+e0816c14a1975eb9e5249673d420ef1241846889654897841101865ea2026c0c  bandecao-pdv-instalador-1.1.0.exe.blockmap
+073cdc30fc7891231b4dd9cd0785e0890bc7fcb9ce929de2ef0a270532beedf0  latest.yml
